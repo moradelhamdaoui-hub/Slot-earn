@@ -1,0 +1,2 @@
+# Slot-earn
+casino
